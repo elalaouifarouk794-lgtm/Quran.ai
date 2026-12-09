@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101326"><title>Tartil AI Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1020;--panel:#151a30;--panel2:#1c2340;--text:#f4f5ff;--muted:#9ba3c2;--line:#2a3150;--accent:#8b78ff;--accent2:#35c9d7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -20%,#29215b 0,transparent 42%),var(--bg);color:var(--text);font-family:Inter,"Noto Sans Arabic",sans-serif;min-height:100vh}
+button,textarea,select{font:inherit}.app{display:grid;grid-template-columns:270px 1fr;min-height:100vh}.sidebar{background:#10152a;border-left:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:20px}.logo{width:40px;height:40px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:21px;box-shadow:0 8px 28px #7867ff55}.sub{color:var(--muted);font-size:12px;margin-top:3px}.new,.nav button,.secondary{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:12px;padding:12px;text-align:right;cursor:pointer}.new{background:linear-gradient(110deg,#7161df,#4c72c9);border:0;text-align:center;font-weight:700}.section{font-size:11px;color:var(--muted);padding:0 8px 7px}.nav{display:grid;gap:7px}.nav button{background:transparent;border-color:transparent;color:#cbd0e8}.nav button:hover,.nav button.active{background:var(--panel2);border-color:var(--line);color:white}.profile{margin-top:auto;border-top:1px solid var(--line);padding-top:15px;display:flex;align-items:center;gap:10px}.avatar{width:36px;height:36px;border-radius:50%;background:#3b4268;display:grid;place-items:center}.main{display:flex;flex-direction:column;min-height:100vh}.top{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 28px}.top span{color:var(--muted);font-size:13px}.top select{background:var(--panel);color:var(--text);border:1px solid var(--line);padding:9px;border-radius:10px}.content{width:min(900px,100%);margin:0 auto;padding:35px 24px 150px;flex:1}.hero{text-align:center;margin:7vh 0 38px}.orb{width:72px;height:72px;border-radius:25px;margin:0 auto 20px;background:linear-gradient(135deg,#9b79ff,#37cbd6);box-shadow:0 0 55px #7b6cff66;display:grid;place-items:center;font-size:34px}.hero h1{font-size:clamp(27px,4vw,42px);margin:0 0 12px}.gradient{background:linear-gradient(90deg,#b39cff,#56dce1);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);line-height:1.8}.suggestions{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:680px;margin:0 auto}.suggestions button{background:#171d35;border:1px solid var(--line);border-radius:15px;color:#e9eaff;padding:16px;text-align:right;cursor:pointer;line-height:1.6}.suggestions button:hover{border-color:var(--accent)}.chat{display:grid;gap:18px}.msg{display:flex;gap:12px;align-items:flex-start;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere}.msg .bubble{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 17px;max-width:90%}.msg.user{flex-direction:row-reverse}.msg.user .bubble{background:#27234b}.msg .who{width:32px;height:32px;flex:0 0 32px;border-radius:11px;background:linear-gradient(135deg,#7566dc,#36bfc9);display:grid;place-items:center}.composer-wrap{position:fixed;bottom:0;left:270px;right:0;padding:18px 24px 22px;background:linear-gradient(transparent,var(--bg) 24%)}.composer{width:min(850px,100%);margin:auto;background:#171d35;border:1px solid #3b4266;border-radius:19px;padding:12px;box-shadow:0 15px 55px #0006}.composer textarea{width:100%;resize:none;min-height:54px;max-height:160px;background:transparent;border:0;outline:0;color:white;padding:10px}.actions{display:flex;align-items:center;gap:8px}.actions .hint{color:var(--muted);font-size:11px;margin-inline-start:auto}.iconbtn,.send{border:1px solid var(--line);background:#222a49;color:white;border-radius:11px;padding:9px 12px;cursor:pointer}.send{background:linear-gradient(110deg,#7665e8,#388bc9);border:0;font-weight:700}.send:disabled{opacity:.5;cursor:not-allowed}.typing{color:var(--muted);font-size:13px}.error{color:#ff9aab;background:#3a1c2b;padding:12px;border-radius:12px}.foot{text-align:center;color:#737c9d;font-size:11px;margin-top:12px}
+@media(max-width:760px){.app{grid-template-columns:1fr}.sidebar{display:none}.top{padding:0 16px}.content{padding:20px 15px 155px}.composer-wrap{left:0;padding:12px}.hero{margin:6vh 0 28px}.suggestions{grid-template-columns:1fr}.top .mobilebrand{font-weight:800}}
+</style></head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">✦</div><div>TARTIL AI PRO<div class="sub">Your intelligent companion</div></div></div>
+ <button class="new" id="newChat">＋ محادثة جديدة</button>
+ <div><div class="section">الأدوات</div><div class="nav">
+ <button class="active" data-agent="general">✦ المساعد الذكي</button>
+ <button data-agent="quran">☾ تعلم القرآن</button>
+ <button data-agent="study">▤ المساعد الدراسي</button>
+ <button data-agent="arabic">أب معلّم العربية</button>
+ <button data-agent="writing">✎ الكتابة والإبداع</button>
+ <button data-agent="translate">⇄ الترجمة</button>
+ <button data-agent="coding">⌘ البرمجة</button>
+ </div></div>
+ <div class="profile"><div class="avatar">ف</div><div><strong>Guest User</strong><div class="sub">نسخة تجريبية</div></div></div>
+</aside>
+<main class="main">
+ <header class="top"><strong class="mobilebrand">TARTIL AI PRO</strong><span id="agentName">المساعد الذكي</span><select id="lang"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select></header>
+ <section class="content">
+  <div class="hero" id="hero"><div class="orb">✦</div><h1>مرحباً بك في <span class="gradient">Tartil AI</span></h1><p>مساعدك الذكي للتعلّم والكتابة والبحث والإجابة عن أسئلتك.</p>
+   <div class="suggestions"><button data-prompt="شرح لي موضوعاً صعباً بطريقة سهلة وبأمثلة.">📚 شرح درس بطريقة سهلة</button><button data-prompt="ساعدني على تعلم اللغة العربية.">📝 تعلم اللغة العربية</button><button data-prompt="كيف أبدأ في حفظ القرآن وتنظيم المراجعة؟">☾ تنظيم حفظ القرآن</button><button data-prompt="اكتب لي خطة بحث منظمة حول موضوع أختاره.">🔎 ساعدني في البحث</button></div>
+  </div>
+  <div class="chat" id="chat"></div>
+ </section>
+ <div class="composer-wrap"><div class="composer"><textarea id="prompt" placeholder="اكتب رسالتك إلى Tartil AI..."></textarea><div class="actions"><button class="iconbtn" id="mic" title="إملاء صوتي">🎙</button><button class="iconbtn" id="speak" title="قراءة آخر إجابة">🔊</button><span class="hint">قد تتحقق من المعلومات المهمة</span><button class="send" id="send">إرسال ↑</button></div></div><div class="foot">Tartil AI قد يخطئ. تحقق من المعلومات الدينية من مصادر موثوقة.</div></div>
+</main></div>
+<script>
+const chatEl=document.getElementById('chat'), promptEl=document.getElementById('prompt');
+let agent='general', history=[], lastAnswer='';
+const names={general:'المساعد الذكي',quran:'تعلم القرآن',study:'المساعد الدراسي',arabic:'معلّم العربية',writing:'الكتابة والإبداع',translate:'الترجمة',coding:'البرمجة'};
+function addMessage(role,text){const row=document.createElement('div');row.className='msg '+(role==='user'?'user':'');const who=document.createElement('div');who.className='who';who.textContent=role==='user'?'أنت':'✦';const bubble=document.createElement('div');bubble.className='bubble';bubble.textContent=text;row.append(who,bubble);chatEl.append(row);row.scrollIntoView({behavior:'smooth',block:'end'});return bubble}
+function newChat(){history=[];chatEl.innerHTML='';document.getElementById('hero').style.display='';}
+document.getElementById('newChat').onclick=newChat;
+document.querySelectorAll('[data-agent]').forEach(b=>b.onclick=()=>{agent=b.dataset.agent;document.querySelectorAll('[data-agent]').forEach(x=>x.classList.toggle('active',x===b));document.getElementById('agentName').textContent=names[agent]});
+document.querySelectorAll('[data-prompt]').forEach(b=>b.onclick=()=>{promptEl.value=b.dataset.prompt;promptEl.focus()});
+async function send(){const message=promptEl.value.trim();if(!message)return;promptEl.value='';document.getElementById('hero').style.display='none';addMessage('user',message);const bubble=addMessage('model','يفكر...');document.getElementById('send').disabled=true;
+ try{const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message,agent,history})});const data=await r.json();if(!r.ok)throw new Error(data.error||'تعذر إكمال الطلب');bubble.textContent=data.answer;history.push({role:'user',text:message},{role:'model',text:data.answer});lastAnswer=data.answer;}
+ catch(e){bubble.className='bubble error';bubble.textContent=e.message;}
+ finally{document.getElementById('send').disabled=false;promptEl.focus();}}
+document.getElementById('send').onclick=send;
+promptEl.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}});
+document.getElementById('speak').onclick=()=>{if(!lastAnswer)return;const u=new SpeechSynthesisUtterance(lastAnswer);u.lang=document.getElementById('lang').value==='ar'?'ar-SA':document.getElementById('lang').value; speechSynthesis.speak(u)};
+document.getElementById('mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){alert('الإملاء الصوتي غير مدعوم في هذا المتصفح.');return}const rec=new SR();rec.lang=document.getElementById('lang').value==='ar'?'ar-MA':document.getElementById('lang').value==='fr'?'fr-FR':'en-US';rec.onresult=e=>{promptEl.value+=e.results[0][0].transcript};rec.start()};
+</script></body></html>
